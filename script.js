@@ -1,6 +1,18 @@
 const chapters = [
-  { file: "content/main-group.md", title: "1. Main-group elements" },
-  { file: "content/transition.md", title: "2. Transition elements" },
+  { file: "content/IA-IIA.md", title: "1.1 IA, IIA" },
+  { file: "content/IIIA.md", title: "1.2 IIIA" },
+  { file: "content/IVA.md", title: "1.3 IVA" },
+  { file: "content/VA.md", title: "1.4 VA" },
+  { file: "content/VIA.md", title: "1.5 VIA" },
+  { file: "content/VIIA.md", title: "1.6 VIIA" },
+  { file: "content/VIIIA.md", title: "1.7 VIIIA" },
+  { file: "content/IB-IIB.md", title: "2.1 IB, IIB" },
+  { file: "content/IIIB.md", title: "2.2 IIIB" },
+  { file: "content/IVB.md", title: "2.3 IVB" },
+  { file: "content/VB.md", title: "2.4 VB" },
+  { file: "content/VIB.md", title: "2.5 VIB" },
+  { file: "content/VIIB.md", title: "2.6 VIIB" },
+  { file: "content/VIIIB.md", title: "2.7 VIIIB" },
 ];
 const cardsDiv = document.getElementById("cards");
 const homeDiv = document.getElementById("home");
