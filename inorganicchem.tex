@@ -1,0 +1,118 @@
+\documentclass[11pt,letterpaper,twocolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{verbatim}
+\usepackage{charter}
+\usepackage{amsmath,amsfonts,amssymb,amsthm}
+\usepackage{appendix}
+\usepackage{ragged2e}
+\usepackage{array}
+\usepackage{epstopdf}
+\usepackage{etoolbox}
+\usepackage{fancyhdr}
+\usepackage{booktabs}
+\usepackage{arydshln}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\usepackage{geometry}
+\usepackage[version=4]{mhchem}
+\usepackage[colorlinks=true, urlcolor=blue]{hyperref}
+\geometry{
+  top=0.8in,            
+  inner=0.5in,
+  outer=0.5in,
+  bottom=0.9in,
+  headheight=4ex,       
+  headsep=6.5ex,         
+}
+\usepackage{graphicx}
+\usepackage{mathtools}
+\usepackage{multirow}
+\usepackage{pdfpages}
+\usepackage{subfiles}
+\usepackage[compact]{titlesec}
+\usepackage{stfloats}
+\usepackage{mhchem}
+
+\usepackage{siunitx}
+\setlength{\columnsep}{30pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{0mm}
+\renewcommand{\footrulewidth}{0mm}
+\makeatletter
+\patchcmd{\headrule}{\hrule}{\color{black}\hrule}{}{} 
+\patchcmd{\footrule}{\hrule}{\color{black}\hrule}{}{} 
+\lfoot{\footnotesize \copyright\ 2026 Kaiser - Hieu N Le. Summaries and solutions by the author.}
+\makeatother
+\definecolor{blueM}{cmyk}{1.0,0.49,0.0,0.47}
+\chead[C]{
+      \begin{tabular}{m{1.5cm}m{11.5cm}m{2.5cm}}
+      &
+      \centering
+     \fcolorbox{white}{black}{\fbox{\begin{minipage}{11.5cm}
+     \centering
+     \textcolor{white}{ Inorganic Chemistry}
+     \end{minipage}}}
+         &
+        \centering
+         \tiny{ \vspace{3.5mm} Bibliography\\
+          for Olympiad students\\ 
+          }\tabularnewline
+          \end{tabular}
+    }
+    
+\begin{document}
+\twocolumn[\begin{@twocolum=======nfalse}
+\hspace{25pt}
+\begin{minipage}{0.75\textwidth}
+\vspace{5mm}
+    \LARGE{\textbf{Descriptive Chemistry}} 
+    \vspace{3mm}
+    \vspace{3mm}
+\noindent\textit{\small {Hieu N Le}}
+
+    \large{\textbf{Chemistry of the main-group elements:} all main-group elements except for the radioactive ones } 
+    \vspace{2mm}
+    
+    \large{\textbf{Chemistry of the transition elements:}} all transition elements in periods 4 and 5 (except \textbf{\textit{Cd}}), as well as \textit{\textbf{Pt, Au}} and \textbf{\textit{Hg}}\newline
+
+\end{minipage}
+
+\small
+
+\vspace{11pt}
+
+\centerline{\rule{0.95\textwidth}{0.4pt}}
+
+\begin{center}
+    
+    \begin{minipage}{0.9\textwidth}
+        \noindent
+        \textbf{Abstract:} This document presents the theory of several elements in the periodic table, along with their physical and chemical properties, to help readers gain a deeper understanding and solve related problems. It also develops the reader's critical thinking skills through the worked solutions.\\
+        \fontsize{0.35cm}{0.5cm}\selectfont \textit{This document is for reference and educational purposes only.\newline 
+    All problems in this collection are taken from \href{https://icho.sk/competition-problems/}{the collection of olympiad problems at the IIS } }
+    \vspace{1mm} 
+        \vspace{4mm}\\
+        \noindent
+        \textbf{Recommended study approach:} learn the summary notes on the properties of each element, then work through the problems independently before looking at the answers.
+    
+    \end{minipage}
+    
+\end{center}
+
+\centerline{\rule{0.95\textwidth}{0.4pt}}
+
+\vspace{15pt}
+\end{@twocolumnfalse}]
+\section{Main-group elements}
+\justify
+\subfile{maingroup/main-group elements}
+\section{Transition elements}
+\subfile{transitiongroup/transition elements}
+\end{document}
