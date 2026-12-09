@@ -2,34 +2,34 @@
 
 ## 1. Physical properties
 
-### 1.1 Group IA (alkali metals: $\ce{Li}$, $\ce{Na}$, $\ce{K}$, $\ce{Rb}$, $\ce{Cs}$)
+### 1.1 Group IA (alkali metals: Li, Na, K, Rb, Cs)
 
 - **General properties:**
-  - Silvery-white metals, **very soft** (can be cut with a knife), becoming softer down the group. $\ce{Cs}$ has a pale golden tint.
-  - **Low density.** $\ce{Li}$, $\ce{Na}$ and $\ce{K}$ are less dense than water.
-  - **Low melting and boiling points**, decreasing from $\ce{Li}$ to $\ce{Cs}$. Reason: each atom contributes only one electron to the metallic bond and the atomic radius is large, so the bonding is weak. Crystal structure: body-centered cubic (bcc).
+  - Silvery-white metals, **very soft** (can be cut with a knife), becoming softer down the group. Cs has a pale golden tint.
+  - **Low density.** Li, Na and K are less dense than water.
+  - **Low melting and boiling points**, decreasing from Li to Cs. Reason: each atom contributes only one electron to the metallic bond and the atomic radius is large, so the bonding is weak. Crystal structure: body-centered cubic (bcc).
   - Good electrical and thermal conductors.
-  - **Characteristic flame colors:** $\ce{Li}$ deep red, $\ce{Na}$ yellow, $\ce{K}$ pale violet, $\ce{Rb}$ red-violet, $\ce{Cs}$ blue-violet.
+  - **Characteristic flame colors:** Li deep red, Na yellow, K pale violet, Rb red-violet, Cs blue-violet.
   - Low first ionization energy and low electronegativity; atomic radius increases down the group.
 - **Exceptions and points to remember:**
-  - **$\ce{Li}$** has the highest melting point in the group (about 181 °C) and is the hardest alkali metal. It is also the lightest metal ($d \approx 0.53$ g/cm³).
-  - **Density does not vary regularly:** $\ce{K}$ (0.86 g/cm³) is less dense than $\ce{Na}$ (0.97 g/cm³) because the atomic volume increases faster than the atomic mass. $\ce{Rb}$ (1.53 g/cm³) and $\ce{Cs}$ (1.93 g/cm³) are denser than water.
-  - **$\ce{Cs}$** melts at about 28 °C, close to room temperature. The **$\ce{Na}$–$\ce{K}$** alloy is liquid at room temperature.
-  - They dissolve in liquid $\ce{NH3}$ to give blue, electrically conducting solutions (solvated electrons, $\ce{e^-}(\ce{NH3})$).
-  - **$\ce{H}$** is placed in Group IA but is a nonmetal and a gas, with no metallic properties under normal conditions.
+  - **Li** has the highest melting point in the group (about 181 °C) and is the hardest alkali metal. It is also the lightest metal (d ≈ 0.53 g/cm³).
+  - **Density does not vary regularly:** K (0.86 g/cm³) is less dense than Na (0.97 g/cm³) because the atomic volume increases faster than the atomic mass. Rb (1.53 g/cm³) and Cs (1.93 g/cm³) are denser than water.
+  - **Cs** melts at about 28 °C, close to room temperature. The **Na–K** alloy is liquid at room temperature.
+  - They dissolve in liquid NH₃ to give blue, electrically conducting solutions (solvated electrons, e⁻(NH₃)).
+  - **H** is placed in Group IA but is a nonmetal and a gas, with no metallic properties under normal conditions.
 
-### 1.2 Group IIA (alkaline earth metals: $\ce{Be}$, $\ce{Mg}$, $\ce{Ca}$, $\ce{Sr}$, $\ce{Ba}$)
+### 1.2 Group IIA (alkaline earth metals: Be, Mg, Ca, Sr, Ba)
 
 - **General properties:**
   - Silvery-white or gray metals, **harder, denser and with higher melting points than Group IA** (each atom contributes two electrons and the radius is smaller, so the metallic bonding is stronger).
   - Good electrical and thermal conductors.
-  - **Flame colors:** $\ce{Ca}$ brick red, $\ce{Sr}$ deep red, $\ce{Ba}$ yellow-green. **$\ce{Be}$ and $\ce{Mg}$ give no flame color** because their electrons require too much energy to be excited.
+  - **Flame colors:** Ca brick red, Sr deep red, Ba yellow-green. **Be and Mg give no flame color** because their electrons require too much energy to be excited.
   - Higher ionization energies than Group IA elements in the same period.
 - **Exceptions and points to remember:**
-  - **Melting points do not vary regularly:** $\ce{Be}$ ≈ 1287 °C, $\ce{Mg}$ ≈ 650 °C, $\ce{Ca}$ ≈ 842 °C, $\ce{Sr}$ ≈ 777 °C, $\ce{Ba}$ ≈ 727 °C. This is due to different crystal structures ($\ce{Be}$, $\ce{Mg}$: hexagonal close-packed, hcp; $\ce{Ca}$, $\ce{Sr}$: face-centered cubic, fcc; $\ce{Ba}$: bcc).
-  - **Density is also irregular:** $\ce{Ca}$ (1.55 g/cm³) is the least dense in the group, even lower than $\ce{Mg}$ (1.74 g/cm³). $\ce{Ba}$ is the densest (≈ 3.5 g/cm³).
-  - **$\ce{Be}$** differs markedly from the other elements: very hard and brittle, the highest melting point in the group, very light relative to its strength, transparent to X-rays, and toxic.
-  - **$\ce{Mg}$** is light and is used in structural alloys ($\ce{Mg}$–$\ce{Al}$).
+  - **Melting points do not vary regularly:** Be ≈ 1287 °C, Mg ≈ 650 °C, Ca ≈ 842 °C, Sr ≈ 777 °C, Ba ≈ 727 °C. This is due to different crystal structures (Be, Mg: hexagonal close-packed, hcp; Ca, Sr: face-centered cubic, fcc; Ba: bcc).
+  - **Density is also irregular:** Ca (1.55 g/cm³) is the least dense in the group, even lower than Mg (1.74 g/cm³). Ba is the densest (≈ 3.5 g/cm³).
+  - **Be** differs markedly from the other elements: very hard and brittle, the highest melting point in the group, very light relative to its strength, transparent to X-rays, and toxic.
+  - **Mg** is light and is used in structural alloys (Mg–Al).
 
 ### 1.3 Quick comparison
 
@@ -45,278 +45,244 @@
 
 ## 2. Chemical properties
 
-### 2.1 Group IA (alkali metals: $\ce{Li}$, $\ce{Na}$, $\ce{K}$, $\ce{Rb}$, $\ce{Cs}$)
+> Notation: ↑ gas evolved, ↓ precipitate, —Δ→ on heating, ⇌ equilibrium.
+
+### 2.1 Group IA (alkali metals: Li, Na, K, Rb, Cs)
 
 **2.1.1 General chemical properties of the metals**
 
-- Electron configuration $ns^1$; the only oxidation state is $+1$. They are **very strong reducing agents**, with reactivity increasing from $\ce{Li}$ to $\ce{Cs}$. (In terms of standard electrode potential in water, $\ce{Li}$ is actually the most negative because of its very large hydration energy.)
-- **With water:** they give the hydroxide and hydrogen. $\ce{Li}$ reacts gently, $\ce{Na}$ vigorously, $\ce{K}$ ignites, and $\ce{Rb}$ and $\ce{Cs}$ react explosively.
+- Electron configuration ns¹; the only oxidation state is +1. They are **very strong reducing agents**, with reactivity increasing from Li to Cs. (In terms of standard electrode potential in water, Li is actually the most negative because of its very large hydration energy.)
+- **With water:** they give the hydroxide and hydrogen. Li reacts gently, Na vigorously, K ignites, and Rb and Cs react explosively.
 
-  $$\ce{2M + 2H2O -> 2MOH + H2 ^}$$
+  <p align="center">2M + 2H₂O → 2MOH + H₂↑</p>
 
-- **With oxygen:** the product depends on the metal (see section 2.1.2). They are stored under kerosene ($\ce{Li}$ under paraffin, because it is less dense than kerosene).
+- **With oxygen:** the product depends on the metal (see section 2.1.2). They are stored under kerosene (Li under paraffin, because it is less dense than kerosene).
 - **With halogens, sulfur and hydrogen** (the latter on heating, giving ionic hydrides):
 
-  $$
-  \begin{gathered}
-  \ce{2M + X2 -> 2MX} \\
-  \ce{2M + S -> M2S} \\
-  \ce{2M + H2 ->[\Delta] 2MH}
-  \end{gathered}
-  $$
+  <p align="center">
+  2M + X₂ → 2MX<br>
+  2M + S → M₂S<br>
+  2M + H₂ —Δ→ 2MH
+  </p>
 
-- **Only $\ce{Li}$** reacts with $\ce{N2}$ at room temperature; it also forms a carbide with carbon:
+- **Only Li** reacts with N₂ at room temperature; it also forms a carbide with carbon:
 
-  $$
-  \begin{gathered}
-  \ce{6Li + N2 -> 2Li3N} \\
-  \ce{2Li + 2C -> Li2C2}
-  \end{gathered}
-  $$
+  <p align="center">
+  6Li + N₂ → 2Li₃N<br>
+  2Li + 2C → Li₂C₂
+  </p>
 
-- They dissolve in liquid $\ce{NH3}$ and react with alcohols to give alkoxides:
+- They dissolve in liquid NH₃ and react with alcohols to give alkoxides:
 
-  $$\ce{2Na + 2ROH -> 2RONa + H2 ^}$$
+  <p align="center">2Na + 2ROH → 2RONa + H₂↑</p>
 
 **2.1.2 Oxides, peroxides and superoxides.** The larger the cation, the more stable the compound with a large oxygen anion.
 
-- $\ce{Li}$ gives the normal oxide $\ce{Li2O}$:
+- Li gives the normal oxide Li₂O:
 
-  $$\ce{4Li + O2 -> 2Li2O}$$
+  <p align="center">4Li + O₂ → 2Li₂O</p>
 
-- $\ce{Na}$ burns in air to give the peroxide $\ce{Na2O2}$; $\ce{Na2O}$ is prepared indirectly:
+- Na burns in air to give the peroxide Na₂O₂; Na₂O is prepared indirectly:
 
-  $$
-  \begin{gathered}
-  \ce{2Na + O2 -> Na2O2} \\
-  \ce{Na2O2 + 2Na -> 2Na2O}
-  \end{gathered}
-  $$
+  <p align="center">
+  2Na + O₂ → Na₂O₂<br>
+  Na₂O₂ + 2Na → 2Na₂O
+  </p>
 
-- $\ce{K}$, $\ce{Rb}$ and $\ce{Cs}$ give superoxides $\ce{MO2}$ (paramagnetic, because the $\ce{O2^-}$ ion has one unpaired electron; yellow-orange). Red ozonides $\ce{MO3}$ also exist.
+- K, Rb and Cs give superoxides MO₂ (paramagnetic, because the O₂⁻ ion has one unpaired electron; yellow-orange). Red ozonides MO₃ also exist.
 
-  $$\ce{M + O2 -> MO2}$$
+  <p align="center">M + O₂ → MO₂</p>
 
-- The oxides $\ce{M2O}$ are strongly basic and dissolve in water to give $\ce{MOH}$:
+- The oxides M₂O are strongly basic and dissolve in water to give MOH:
 
-  $$\ce{M2O + H2O -> 2MOH}$$
+  <p align="center">M₂O + H₂O → 2MOH</p>
 
-- **Peroxides** are strong oxidizing agents; they hydrolyze and react with $\ce{CO2}$ (used to generate $\ce{O2}$ in submarines):
+- **Peroxides** are strong oxidizing agents; they hydrolyze and react with CO₂ (used to generate O₂ in submarines):
 
-  $$
-  \begin{gathered}
-  \ce{Na2O2 + 2H2O -> 2NaOH + H2O2} \\
-  \ce{2Na2O2 + 2CO2 -> 2Na2CO3 + O2 ^}
-  \end{gathered}
-  $$
+  <p align="center">
+  Na₂O₂ + 2H₂O → 2NaOH + H₂O₂<br>
+  2Na₂O₂ + 2CO₂ → 2Na₂CO₃ + O₂↑
+  </p>
 
-- **Superoxides** react with water and $\ce{CO2}$ releasing oxygen (used in breathing masks):
+- **Superoxides** react with water and CO₂ releasing oxygen (used in breathing masks):
 
-  $$
-  \begin{gathered}
-  \ce{4KO2 + 2H2O -> 4KOH + 3O2 ^} \\
-  \ce{4KO2 + 2CO2 -> 2K2CO3 + 3O2 ^}
-  \end{gathered}
-  $$
+  <p align="center">
+  4KO₂ + 2H₂O → 4KOH + 3O₂↑<br>
+  4KO₂ + 2CO₂ → 2K₂CO₃ + 3O₂↑
+  </p>
 
 **2.1.3 Hydroxides**
 
-- $\ce{MOH}$ are **strong bases**, very soluble, and strongly hygroscopic. They also absorb $\ce{CO2}$. Basicity increases from $\ce{LiOH}$ to $\ce{CsOH}$.
+- MOH are **strong bases**, very soluble, and strongly hygroscopic. They also absorb CO₂. Basicity increases from LiOH to CsOH.
 
-  $$\ce{2NaOH + CO2 -> Na2CO3 + H2O}$$
+  <p align="center">2NaOH + CO₂ → Na₂CO₃ + H₂O</p>
 
-- $\ce{LiOH}$ is less soluble and weaker; on heating it decomposes to $\ce{Li2O}$, whereas the other hydroxides are thermally stable.
+- LiOH is less soluble and weaker; on heating it decomposes to Li₂O, whereas the other hydroxides are thermally stable.
 
-  $$\ce{2LiOH ->[\Delta] Li2O + H2O}$$
+  <p align="center">2LiOH —Δ→ Li₂O + H₂O</p>
 
 - They dissolve amphoteric metals and oxides:
 
-  $$
-  \begin{gathered}
-  \ce{2Al + 2NaOH + 6H2O -> 2Na[Al(OH)4] + 3H2 ^} \\
-  \ce{SiO2 + 2NaOH -> Na2SiO3 + H2O}
-  \end{gathered}
-  $$
+  <p align="center">
+  2Al + 2NaOH + 6H₂O → 2Na[Al(OH)₄] + 3H₂↑<br>
+  SiO₂ + 2NaOH → Na₂SiO₃ + H₂O
+  </p>
 
 **2.1.4 Salts**
 
 - Most are **soluble in water**, colorless (if the anion is colorless) and thermally stable.
-- **Exceptions:** lithium salts are sparingly soluble ($\ce{LiF}$, $\ce{Li2CO3}$, $\ce{Li3PO4}$), resembling magnesium (diagonal relationship). Some salts of $\ce{K}$, $\ce{Rb}$ and $\ce{Cs}$ are sparingly soluble: $\ce{KClO4}$, $\ce{K2[PtCl6]}$, $\ce{KHC4H4O6}$ (hydrogen tartrate). Potassium is precipitated as a yellow solid by hexanitritocobaltate(III), which $\ce{Na+}$ does not give:
+- **Exceptions:** lithium salts are sparingly soluble (LiF, Li₂CO₃, Li₃PO₄), resembling magnesium (diagonal relationship). Some salts of K, Rb and Cs are sparingly soluble: KClO₄, K₂[PtCl₆], KHC₄H₄O₆ (hydrogen tartrate). Potassium is precipitated as a yellow solid by hexanitritocobaltate(III), which Na⁺ does not give:
 
-  $$\ce{3K+ + [Co(NO2)6]^3- -> K3[Co(NO2)6] v}$$
+  <p align="center">3K⁺ + [Co(NO₂)₆]³⁻ → K₃[Co(NO₂)₆]↓</p>
 
-- **Thermal decomposition:** $\ce{Li2CO3}$ decomposes on strong heating, while the other carbonates are stable. $\ce{LiNO3}$ gives the oxide, whereas $\ce{NaNO3}$ and $\ce{KNO3}$ give nitrites. Hydrogencarbonates decompose to carbonates ($\ce{LiHCO3}$ exists only in solution).
+- **Thermal decomposition:** Li₂CO₃ decomposes on strong heating, while the other carbonates are stable. LiNO₃ gives the oxide, whereas NaNO₃ and KNO₃ give nitrites. Hydrogencarbonates decompose to carbonates (LiHCO₃ exists only in solution).
 
-  $$
-  \begin{gathered}
-  \ce{Li2CO3 ->[\Delta] Li2O + CO2 ^} \\
-  \ce{4LiNO3 ->[\Delta] 2Li2O + 4NO2 ^ + O2 ^} \\
-  \ce{2NaNO3 ->[\Delta] 2NaNO2 + O2 ^} \\
-  \ce{2NaHCO3 ->[\Delta] Na2CO3 + CO2 ^ + H2O}
-  \end{gathered}
-  $$
+  <p align="center">
+  Li₂CO₃ —Δ→ Li₂O + CO₂↑<br>
+  4LiNO₃ —Δ→ 2Li₂O + 4NO₂↑ + O₂↑<br>
+  2NaNO₃ —Δ→ 2NaNO₂ + O₂↑<br>
+  2NaHCO₃ —Δ→ Na₂CO₃ + CO₂↑ + H₂O
+  </p>
 
 **2.1.5 Complexes**
 
-- $\ce{M+}$ has a small charge and a large radius, so its tendency to form complexes is **very weak**; they exist mainly as hydrated ions:
+- M⁺ has a small charge and a large radius, so its tendency to form complexes is **very weak**; they exist mainly as hydrated ions:
 
-  $$
-  \begin{gathered}
-  \ce{Li+ + 4H2O -> [Li(H2O)4]+} \\
-  \ce{Na+ + 6H2O -> [Na(H2O)6]+}
-  \end{gathered}
-  $$
+  <p align="center">
+  Li⁺ + 4H₂O → [Li(H₂O)₄]⁺<br>
+  Na⁺ + 6H₂O → [Na(H₂O)₆]⁺
+  </p>
 
-- They form stable complexes with **crown ethers** and **cryptands**, selectively according to cavity size: 12-crown-4 for $\ce{Li+}$, 15-crown-5 for $\ce{Na+}$, 18-crown-6 for $\ce{K+}$; cryptand [2.2.2] is highly selective for $\ce{K+}$.
+- They form stable complexes with **crown ethers** and **cryptands**, selectively according to cavity size: 12-crown-4 for Li⁺, 15-crown-5 for Na⁺, 18-crown-6 for K⁺; cryptand [2.2.2] is highly selective for K⁺.
 
-### 2.2 Group IIA (alkaline earth metals: $\ce{Be}$, $\ce{Mg}$, $\ce{Ca}$, $\ce{Sr}$, $\ce{Ba}$)
+### 2.2 Group IIA (alkaline earth metals: Be, Mg, Ca, Sr, Ba)
 
 **2.2.1 General chemical properties of the metals**
 
-- Electron configuration $ns^2$; oxidation state $+2$. They are strong reducing agents, but **weaker than the alkali metals** of the same period; reactivity increases from $\ce{Be}$ to $\ce{Ba}$.
-- **With water:** $\ce{Be}$ does not react (passivated by an oxide film); $\ce{Mg}$ reacts slowly in the cold and rapidly with steam; $\ce{Ca}$, $\ce{Sr}$ and $\ce{Ba}$ react with cold water ($\ce{M}$ = $\ce{Ca}$, $\ce{Sr}$, $\ce{Ba}$ in the first equation):
+- Electron configuration ns²; oxidation state +2. They are strong reducing agents, but **weaker than the alkali metals** of the same period; reactivity increases from Be to Ba.
+- **With water:** Be does not react (passivated by an oxide film); Mg reacts slowly in the cold and rapidly with steam; Ca, Sr and Ba react with cold water (M = Ca, Sr, Ba in the first equation):
 
-  $$
-  \begin{gathered}
-  \ce{M + 2H2O -> M(OH)2 + H2 ^} \\
-  \ce{Mg + H2O(g) ->[\Delta] MgO + H2 ^}
-  \end{gathered}
-  $$
+  <p align="center">
+  M + 2H₂O → M(OH)₂ + H₂↑<br>
+  Mg + H₂O(g) —Δ→ MgO + H₂↑
+  </p>
 
-- **With oxygen, nitrogen and halogens:** they burn to give the oxide and react with $\ce{N2}$ to give nitrides; $\ce{Mg}$ burns in $\ce{N2}$ and even in $\ce{CO2}$.
+- **With oxygen, nitrogen and halogens:** they burn to give the oxide and react with N₂ to give nitrides; Mg burns in N₂ and even in CO₂.
 
-  $$
-  \begin{gathered}
-  \ce{2M + O2 -> 2MO} \\
-  \ce{3M + N2 -> M3N2} \\
-  \ce{M + X2 -> MX2} \\
-  \ce{2Mg + CO2 -> 2MgO + C}
-  \end{gathered}
-  $$
+  <p align="center">
+  2M + O₂ → 2MO<br>
+  3M + N₂ → M₃N₂<br>
+  M + X₂ → MX₂<br>
+  2Mg + CO₂ → 2MgO + C
+  </p>
 
-- $\ce{Mg}$, $\ce{Ca}$, $\ce{Sr}$ and $\ce{Ba}$ form hydrides on heating with $\ce{H2}$ ($\ce{Be}$ does not react directly):
+- Mg, Ca, Sr and Ba form hydrides on heating with H₂ (Be does not react directly):
 
-  $$\ce{M + H2 ->[\Delta] MH2}$$
+  <p align="center">M + H₂ —Δ→ MH₂</p>
 
-- They form carbides: $\ce{CaC2}$ (acetylide) gives acetylene with water, and $\ce{Be2C}$ (methanide) gives methane:
+- They form carbides: CaC₂ (acetylide) gives acetylene with water, and Be₂C (methanide) gives methane:
 
-  $$
-  \begin{gathered}
-  \ce{CaC2 + 2H2O -> Ca(OH)2 + C2H2 ^} \\
-  \ce{Be2C + 4H2O -> 2Be(OH)2 + CH4 ^}
-  \end{gathered}
-  $$
+  <p align="center">
+  CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂↑<br>
+  Be₂C + 4H₂O → 2Be(OH)₂ + CH₄↑
+  </p>
 
-- **$\ce{Be}$ is amphoteric** ($\ce{Mg}$ does not dissolve in alkali):
+- **Be is amphoteric** (Mg does not dissolve in alkali):
 
-  $$\ce{Be + 2NaOH + 2H2O -> Na2[Be(OH)4] + H2 ^}$$
+  <p align="center">Be + 2NaOH + 2H₂O → Na₂[Be(OH)₄] + H₂↑</p>
 
 **2.2.2 Oxides, peroxides and superoxides**
 
-- **Oxides $\ce{MO}$:** $\ce{BeO}$ is amphoteric, has a very high melting point and is insoluble in water; $\ce{MgO}$ is weakly basic, sparingly soluble and refractory; $\ce{CaO}$, $\ce{SrO}$ and $\ce{BaO}$ are **strongly basic oxides**. Basicity increases down the group. The reaction of $\ce{CaO}$ with water is strongly exothermic.
+- **Oxides MO:** BeO is amphoteric, has a very high melting point and is insoluble in water; MgO is weakly basic, sparingly soluble and refractory; CaO, SrO and BaO are **strongly basic oxides**. Basicity increases down the group. The reaction of CaO with water is strongly exothermic.
 
-  $$
-  \begin{gathered}
-  \ce{CaO + H2O -> Ca(OH)2} \\
-  \ce{BeO + 2HCl -> BeCl2 + H2O} \\
-  \ce{BeO + 2NaOH + H2O -> Na2[Be(OH)4]}
-  \end{gathered}
-  $$
+  <p align="center">
+  CaO + H₂O → Ca(OH)₂<br>
+  BeO + 2HCl → BeCl₂ + H₂O<br>
+  BeO + 2NaOH + H₂O → Na₂[Be(OH)₄]
+  </p>
 
-- **Peroxides** $\ce{CaO2}$, $\ce{SrO2}$ and $\ce{BaO2}$ are known; $\ce{BaO2}$ is formed reversibly from the oxide and gives hydrogen peroxide with acids:
+- **Peroxides** CaO₂, SrO₂ and BaO₂ are known; BaO₂ is formed reversibly from the oxide and gives hydrogen peroxide with acids:
 
-  $$
-  \begin{gathered}
-  \ce{2BaO + O2 <=>[\approx 500\,^\circ\mathrm{C}] 2BaO2} \\
-  \ce{BaO2 + H2SO4 -> BaSO4 v + H2O2}
-  \end{gathered}
-  $$
+  <p align="center">
+  2BaO + O₂ ⇌ 2BaO₂ (≈ 500 °C)<br>
+  BaO₂ + H₂SO₄ → BaSO₄↓ + H₂O₂
+  </p>
 
-- **Superoxides** $\ce{M(O2)2}$ of Group IIA are very unstable and exist only in very small amounts.
+- **Superoxides** M(O₂)₂ of Group IIA are very unstable and exist only in very small amounts.
 
 **2.2.3 Hydroxides**
 
-- **$\ce{Be(OH)2}$ is amphoteric:** it dissolves in acids and in alkali (giving $\ce{[Be(H2O)4]^2+}$ and $\ce{[Be(OH)4]^2-}$, respectively).
+- **Be(OH)₂ is amphoteric:** it dissolves in acids and in alkali (giving [Be(H₂O)₄]²⁺ and [Be(OH)₄]²⁻, respectively).
 
-  $$
-  \begin{gathered}
-  \ce{Be(OH)2 + 2HCl -> BeCl2 + 2H2O} \\
-  \ce{Be(OH)2 + 2NaOH -> Na2[Be(OH)4]}
-  \end{gathered}
-  $$
+  <p align="center">
+  Be(OH)₂ + 2HCl → BeCl₂ + 2H₂O<br>
+  Be(OH)₂ + 2NaOH → Na₂[Be(OH)₄]
+  </p>
 
-- $\ce{Mg(OH)2}$ is a weak base and very sparingly soluble (it dissolves in solutions containing $\ce{NH4+}$); $\ce{Ca(OH)2}$ is slightly soluble (limewater); $\ce{Sr(OH)2}$ and $\ce{Ba(OH)2}$ are more soluble and are strong bases.
+- Mg(OH)₂ is a weak base and very sparingly soluble (it dissolves in solutions containing NH₄⁺); Ca(OH)₂ is slightly soluble (limewater); Sr(OH)₂ and Ba(OH)₂ are more soluble and are strong bases.
 
-  $$\ce{Mg(OH)2 + 2NH4+ -> Mg^2+ + 2NH3 + 2H2O}$$
+  <p align="center">Mg(OH)₂ + 2NH₄⁺ → Mg²⁺ + 2NH₃ + 2H₂O</p>
 
-- **Solubility and basicity increase from $\ce{Be}$ to $\ce{Ba}$.** Thermal stability also increases ($\ce{Mg(OH)2}$ decomposes to $\ce{MgO}$ more easily than $\ce{Ba(OH)2}$):
+- **Solubility and basicity increase from Be to Ba.** Thermal stability also increases (Mg(OH)₂ decomposes to MgO more easily than Ba(OH)₂):
 
-  $$\ce{Mg(OH)2 ->[\Delta] MgO + H2O}$$
+  <p align="center">Mg(OH)₂ —Δ→ MgO + H₂O</p>
 
 **2.2.4 Salts**
 
-- **Solubility:** sulfates become less soluble down the group ($\ce{MgSO4}$ soluble, $\ce{CaSO4}$ sparingly soluble, $\ce{SrSO4}$ and $\ce{BaSO4}$ practically insoluble). $\ce{BaSO4}$ is insoluble even in acids and is used to detect $\ce{SO4^2-}$; the chromates $\ce{BaCrO4}$ and $\ce{SrCrO4}$ are insoluble (yellow).
+- **Solubility:** sulfates become less soluble down the group (MgSO₄ soluble, CaSO₄ sparingly soluble, SrSO₄ and BaSO₄ practically insoluble). BaSO₄ is insoluble even in acids and is used to detect SO₄²⁻; the chromates BaCrO₄ and SrCrO₄ are insoluble (yellow).
 
-  $$
-  \begin{gathered}
-  \ce{Ba^2+ + SO4^2- -> BaSO4 v} \\
-  \ce{Ba^2+ + CrO4^2- -> BaCrO4 v}
-  \end{gathered}
-  $$
+  <p align="center">
+  Ba²⁺ + SO₄²⁻ → BaSO₄↓<br>
+  Ba²⁺ + CrO₄²⁻ → BaCrO₄↓
+  </p>
 
-- Most carbonates, phosphates and oxalates are sparingly soluble; chlorides and nitrates are very soluble; the fluorides $\ce{MgF2}$, $\ce{CaF2}$, $\ce{SrF2}$ and $\ce{BaF2}$ are sparingly soluble.
-- **Thermal decomposition of carbonates:** stability increases down the group ($\ce{BeCO3}$ is very unstable, $\ce{MgCO3}$ decomposes at about 350 °C, $\ce{CaCO3}$ at about 900 °C, $\ce{BaCO3}$ at about 1350 °C). Nitrates decompose to the oxide:
+- Most carbonates, phosphates and oxalates are sparingly soluble; chlorides and nitrates are very soluble; the fluorides MgF₂, CaF₂, SrF₂ and BaF₂ are sparingly soluble.
+- **Thermal decomposition of carbonates:** stability increases down the group (BeCO₃ is very unstable, MgCO₃ decomposes at about 350 °C, CaCO₃ at about 900 °C, BaCO₃ at about 1350 °C). Nitrates decompose to the oxide:
 
-  $$
-  \begin{gathered}
-  \ce{CaCO3 ->[\Delta] CaO + CO2 ^} \\
-  \ce{2M(NO3)2 ->[\Delta] 2MO + 4NO2 ^ + O2 ^}
-  \end{gathered}
-  $$
+  <p align="center">
+  CaCO₃ —Δ→ CaO + CO₂↑<br>
+  2M(NO₃)₂ —Δ→ 2MO + 4NO₂↑ + O₂↑
+  </p>
 
-- Dissolution of limestone in water containing $\ce{CO2}$ (formation of stalactites and hard water):
+- Dissolution of limestone in water containing CO₂ (formation of stalactites and hard water):
 
-  $$\ce{CaCO3 + CO2 + H2O <=> Ca(HCO3)2}$$
+  <p align="center">CaCO₃ + CO₂ + H₂O ⇌ Ca(HCO₃)₂</p>
 
-- **$\ce{BeCl2}$** is a covalent compound with a polymeric chain structure and is a Lewis acid; the $\ce{[Be(H2O)4]^2+}$ ion is strongly hydrolyzed, so its solutions are acidic:
+- **BeCl₂** is a covalent compound with a polymeric chain structure and is a Lewis acid; the [Be(H₂O)₄]²⁺ ion is strongly hydrolyzed, so its solutions are acidic:
 
-  $$\ce{[Be(H2O)4]^2+ + H2O <=> [Be(H2O)3(OH)]+ + H3O+}$$
+  <p align="center">[Be(H₂O)₄]²⁺ + H₂O ⇌ [Be(H₂O)₃(OH)]⁺ + H₃O⁺</p>
 
-- Many salts are hydrated ($\ce{MgCl2*6H2O}$, $\ce{CaCl2*6H2O}$); anhydrous $\ce{CaCl2}$ is used as a drying agent.
+- Many salts are hydrated (MgCl₂·6H₂O, CaCl₂·6H₂O); anhydrous CaCl₂ is used as a drying agent.
 
 **2.2.5 Complexes.** They form complexes more readily than the alkali metals because of their higher charge and smaller radius.
 
-- Hydrated ions: $\ce{[Be(H2O)4]^2+}$ (tetrahedral) and $\ce{[Mg(H2O)6]^2+}$ (octahedral).
-- **$\ce{Be}$:** fluoro and hydroxo complexes, and basic beryllium acetate $\ce{Be4O(CH3COO)6}$.
+- Hydrated ions: [Be(H₂O)₄]²⁺ (tetrahedral) and [Mg(H₂O)₆]²⁺ (octahedral).
+- **Be:** fluoro and hydroxo complexes, and basic beryllium acetate Be₄O(CH₃COO)₆.
 
-  $$\ce{Be^2+ + 4F- -> [BeF4]^2-}$$
+  <p align="center">Be²⁺ + 4F⁻ → [BeF₄]²⁻</p>
 
-- **EDTA** ($\ce{H4Y}$) forms stable 1:1 complexes with $\ce{Ca^2+}$ and $\ce{Mg^2+}$; this is the basis of complexometric titration for water hardness, with Eriochrome Black T (EBT) as indicator.
+- **EDTA** (H₄Y) forms stable 1:1 complexes with Ca²⁺ and Mg²⁺; this is the basis of complexometric titration for water hardness, with Eriochrome Black T (EBT) as indicator.
 
-  $$\ce{Ca^2+ + H2Y^2- -> [CaY]^2- + 2H+}$$
+  <p align="center">Ca²⁺ + H₂Y²⁻ → [CaY]²⁻ + 2H⁺</p>
 
-- **$\ce{Mg}$:** chlorophyll is a magnesium–porphyrin complex; **Grignard** reagents $\ce{RMgX}$ are organometallic compounds:
+- **Mg:** chlorophyll is a magnesium–porphyrin complex; **Grignard** reagents RMgX are organometallic compounds:
 
-  $$\ce{Mg + RX ->[\text{ether}] RMgX}$$
+  <p align="center">Mg + RX —ether→ RMgX</p>
 
-- Crown ethers such as 18-crown-6 also form complexes with $\ce{Sr^2+}$ and $\ce{Ba^2+}$.
+- Crown ethers such as 18-crown-6 also form complexes with Sr²⁺ and Ba²⁺.
 
 ### 2.3 Diagonal relationships (worth remembering)
 
-- **$\ce{Li}$ resembles $\ce{Mg}$:** both form nitrides with $\ce{N2}$; their carbonates, fluorides and phosphates are sparingly soluble and the carbonates decompose easily; their hydroxides are weaker bases.
+- **Li resembles Mg:** both form nitrides with N₂; their carbonates, fluorides and phosphates are sparingly soluble and the carbonates decompose easily; their hydroxides are weaker bases.
 
-  $$
-  \begin{gathered}
-  \ce{6Li + N2 -> 2Li3N} \\
-  \ce{3Mg + N2 -> Mg3N2}
-  \end{gathered}
-  $$
+  <p align="center">
+  6Li + N₂ → 2Li₃N<br>
+  3Mg + N₂ → Mg₃N₂
+  </p>
 
-- **$\ce{Be}$ resembles $\ce{Al}$:** amphoteric oxide and hydroxide, passivation by an oxide film, covalent halides, and a carbide that gives $\ce{CH4}$ with water.
+- **Be resembles Al:** amphoteric oxide and hydroxide, passivation by an oxide film, covalent halides, and a carbide that gives CH₄ with water.
 
-  $$
-  \begin{gathered}
-  \ce{Be2C + 4H2O -> 2Be(OH)2 + CH4 ^} \\
-  \ce{Al4C3 + 12H2O -> 4Al(OH)3 + 3CH4 ^}
-  \end{gathered}
-  $$
+  <p align="center">
+  Be₂C + 4H₂O → 2Be(OH)₂ + CH₄↑<br>
+  Al₄C₃ + 12H₂O → 4Al(OH)₃ + 3CH₄↑
+  </p>
