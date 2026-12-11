@@ -3,7 +3,7 @@
 **Note:** Drawing a diagram before starting is strongly recommended, as it helps you visualize the problem and solve it much faster.
 
 <div style="display: flex; justify-content: center;">
-  <img src="../figure/IA-prob1-sodo.svg" style="width: 90%px; max-width: 100%;" alt="IA-prob1-sodo">
+  <img src="figure/IA-prob1-sodo.svg" style="width: 90%; max-width: 100%;" alt="IA-prob1-sodo">
 </div>
 
 **1. Identify the chemical nature of the starting metals and initial stoichiometry**
@@ -371,7 +371,7 @@ $$\ce{K + O_2 -> KO_2}$$
 **2.2.** Dissolution of sodium in ethylamine ($\ce{EtNH_2}$) in the presence of an equimolar amount of $L$ results in encapsulation of $\ce{Na^+}$ within the cryptand cavity to form $[\ce{Na(cryptand-222)}]^+$, expelling the $3s^1$ valence electrons into lattice cavities as **trapped electrons**. Thus, **B** is an **electride** formulated as **$[\ce{Na(cryptand-222)}]^+\ce{e^-}$** (a deeply colored dark-blue/black metallic-luster solid).
 
 <div style="display: flex; justify-content: center;">
-  <img src="../figure/B-IA-prob3.svg" style="width: 90%; max-width: 90%;" alt="B-IA-prob3">
+  <img src="figure/B-IA-prob3.svg" style="width: 90%; max-width: 90%;" alt="B-IA-prob3">
 </div>
 
 </div>
@@ -383,7 +383,7 @@ $$\ce{Na + L ->[EtNH_2] [Na(L)]^+e^-}$$
 **2.3.** When $L$ is supplied in half-equimolar quantity, one equivalent of $\ce{Na}$ is sequestered as $[\ce{Na(L)}]^+$, while the second equivalent accepts the released electron to attain a closed-shell $3s^2$ configuration, generating the **sodide (natride) anion ($\ce{Na^-}$)**. Consequently, **C** is an **alkalide (sodide)** formulated as **$[\ce{Na(cryptand-222)}]^+\ce{Na^-}$** (a deep bronze-gold crystalline solid).
 
 <div style="display: flex; justify-content: center;">
-  <img src="../figure/C-IA-prob3.svg" style="width: 90%; max-width: 90%;" alt="C-IA-prob3">
+  <img src="figure/C-IA-prob3.svg" style="width: 90%; max-width: 90%;" alt="C-IA-prob3">
 </div>
 
 </div>
@@ -403,7 +403,7 @@ $$\ce{2Na + L ->[EtNH_2] [Na(L)]^+Na^-}$$
 **3.1.** Dissolving metallic sodium in tetrahydrofuran ($\ce{THF}$) containing naphthalene ($\ce{C_{10}H_8}$) induces single-electron transfer from $\ce{Na}$ into the lowest unoccupied molecular orbital (LUMO) of naphthalene, producing **sodium naphthalenide ($\ce{Na^+[C_{10}H_8]^{\bullet -}}$)**. The predominant species in solution are **THF-solvated sodium cations ($[\ce{Na(THF)_n}]^+$)** and **naphthalenide radical anions ($\ce{C_{10}H_8^{\bullet -}}$)**, whose electronic transitions in the red spectral region impart the intense dark-green coloration.
 
 <div style="display: flex; justify-content: center;">
-  <img src="../figure/D-IA-prob3.svg" style="width: 90%; max-width: 90%;" alt="D-IA-prob3">
+  <img src="figure/D-IA-prob3.svg" style="width: 90%; max-width: 90%;" alt="D-IA-prob3">
 </div>
 
 </div>

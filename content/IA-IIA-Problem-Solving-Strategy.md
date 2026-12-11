@@ -24,16 +24,16 @@ When a stoichiometric amount of ammonium carbonate was added to the basic soluti
 # Problem 3: Taken from THE 41ST IChO, Cambridge, Oxford, UK, 2009
 The scheme below summarises some reactions of sodium metal. Where L is Cryptan 222.  
 
-<img src="../figure/IA-Prob3.svg" style="width: 90%; max-width: 750px; display: block; margin: 0 auto;" alt="IA Prob 3">
+<img src="figure/IA-Prob3.svg" style="width: 90%; max-width: 750px; display: block; margin: 0 auto;" alt="IA Prob 3">
 
 <div style="display: flex; justify-content: center; gap: 100px; align-items: flex-start;">
 
   <div>
-    <img src="../figure/cryptan-222.svg" style="width: 200px; max-width: 100%;" alt="Cryptand 222">
+    <img src="figure/cryptan-222.svg" style="width: 200px; max-width: 100%;" alt="Cryptand 222">
   </div>
 
   <div>
-    <img src="../figure/THF.svg" style="width: 80px; max-width: 100%; margin-top: 28px;" alt="THF">
+    <img src="figure/THF.svg" style="width: 80px; max-width: 100%; margin-top: 28px;" alt="THF">
   </div>
 
 </div>
