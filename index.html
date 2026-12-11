@@ -1,14 +1,38 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
   <title>Descriptive Chemistry - Inorganic Chemistry</title>
   <link rel="stylesheet" href="style.css">
+
+  <!-- Markdown -->
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+  <!-- MathJax: Toán + Hóa đầy đủ -->
+  <script>
+    window.MathJax = {
+      loader: {
+        load: ['[tex]/mhchem', '[tex]/ams', '[tex]/physics', '[tex]/autoload', '[tex]/newcommand']
+      },
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        packages: { '[+]': ['mhchem', 'ams', 'physics', 'autoload', 'newcommand'] },
+        mhchem: { legacy: false },
+        tags: 'ams'
+      },
+      chtml: { scale: 1.05 },
+      svg: { scale: 1.05 }
+    };
+  </script>
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <!-- Mermaid: Sơ đồ tư duy -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
 </head>
 <body>
+
   <header class="topbar">
     <div class="black-box">Inorganic Chemistry</div>
     <div class="biblio">Bibliography<br>for Olympiad students</div>
@@ -26,14 +50,18 @@
       <hr>
       <div class="abstract">
         <p><b>Abstract:</b> This document presents the theory of several elements in the periodic table, along with their physical and chemical properties, to help readers gain a deeper understanding and solve related problems. It also develops the reader's critical thinking skills through the worked solutions.</p>
-        <p class="small"><i>This document is for reference and educational purposes only.<br> All problems in this collection are taken from <a href="https://icho.sk/competition-problems/">the collection of olympiad problems at the IIS</a></i></p>
+        <p class="small"><i>This document is for reference and educational purposes only.<br>All problems in this collection are taken from <a href="https://lenguyenhieustd.github.io/ChO-Inorganic-Chemistry/">the collection of olympiad problems at the IIS</a></i></p>
         <p><b>Recommended study approach:</b> learn the summary notes on the properties of each element, then work through the problems independently before looking at the answers.</p>
       </div>
       <hr>
 
       <div class="controls">
-        <input id="search" placeholder="Search...">
-        <button id="toggle-view">Article View (2 columns)</button>
+        <input id="search" placeholder="Search chapter...">
+        <label class="switch">
+  <input type="checkbox" id="toggle-view">
+  <span class="slider"></span>
+</label>
+<span id="view-label">2 columns - OFF</span>
       </div>
 
       <h2>Contents</h2>
@@ -41,7 +69,7 @@
     </div>
 
     <div id="reader" style="display:none">
-      <button id="back">← Back</button>
+      <button id="back">← Back to Contents</button>
       <div id="content" class="article"></div>
     </div>
   </main>
