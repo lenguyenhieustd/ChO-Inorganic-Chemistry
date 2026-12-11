@@ -1,0 +1,88 @@
+<?xml version="1.0" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="831px" height="512px" viewBox="0 0 831 512" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" >
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 4.85 149)" style="font:normal normal normal 240px 'Times New Roman'" >
+X,Y</text>
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 4401.99,2530 L 2765,2530 L 2765,2510 L 4401.99,2510 Z " />
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 4575.99,2520 C 4575.99,2520 4375.99,2571 4375.99,2571 C 4375.99,2571 4400.99,2542.31 4400.99,2520 C 4400.99,2497.25 4375.99,2468 4375.99,2468 C 4375.99,2468 4575.99,2520 4575.99,2520 C 4575.99,2520 4575.99,2520 4575.99,2520 " />
+<path stroke="#000000" stroke-width="1" fill="transparent" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 4575.99,2520 C 4575.99,2520 4375.99,2571 4375.99,2571 C 4375.99,2571 4400.99,2542.31 4400.99,2520 C 4400.99,2497.25 4375.99,2468 4375.99,2468 C 4375.99,2468 4575.99,2520 4575.99,2520 C 4575.99,2520 4575.99,2520 4575.99,2520 " />
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 70.85 123)" style="font:normal normal normal 240px 'Times New Roman'" >
+2.5 </text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 106.85 123)" style="font:normal normal normal 240px 'Times New Roman'" >
+mmol </text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 168.886 123)" style="font:normal normal normal 240px 'Times New Roman'" >
+H</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 186.218 128.4)" style="font:normal normal normal 180px 'Times New Roman'" >
+2</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 269.85 148)" style="font:normal normal normal 240px 'Times New Roman'" >
+XH, </text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 316.514 148)" style="font:normal normal normal 240px 'Times New Roman'" >
+YH</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 351.178 153.4)" style="font:normal normal normal 180px 'Times New Roman'" >
+2</text>
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 7551,2500 L 5945,2500 L 5945,2480 L 7551,2480 Z " />
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 7725,2490 C 7725,2490 7525,2541 7525,2541 C 7525,2541 7550,2512.31 7550,2490 C 7550,2467.25 7525,2438 7525,2438 C 7525,2438 7725,2490 7725,2490 C 7725,2490 7725,2490 7725,2490 " />
+<path stroke="#000000" stroke-width="1" fill="transparent" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 7725,2490 C 7725,2490 7525,2541 7525,2541 C 7525,2541 7550,2512.31 7550,2490 C 7550,2467.25 7525,2438 7525,2438 C 7525,2438 7725,2490 7725,2490 C 7725,2490 7725,2490 7725,2490 " />
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 385.85 115)" style="font:normal normal normal 240px 'Times New Roman'" >
+5 </text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 403.85 115)" style="font:normal normal normal 240px 'Times New Roman'" >
+mmol </text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 465.886 115)" style="font:normal normal normal 240px 'Times New Roman'" >
+H</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 483.218 120.4)" style="font:normal normal normal 180px 'Times New Roman'" >
+2</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 492.218 115)" style="font:normal normal normal 240px 'Times New Roman'" >
+O</text>
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 8613.98,1695.02 L 7872,2437 L 7858,2423 L 8599.98,1681.02 Z " />
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 8730.01,1564.99 C 8730.01,1564.99 8624.95,1742.76 8624.95,1742.76 C 8624.95,1742.76 8622.18,1704.63 8606.27,1688.73 C 8590.37,1672.82 8552.24,1670.05 8552.24,1670.05 C 8552.24,1670.05 8730.01,1564.99 8730.01,1564.99 C 8730.01,1564.99 8730.01,1564.99 8730.01,1564.99 " />
+<path stroke="#000000" stroke-width="1" fill="transparent" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 8730.01,1564.99 C 8730.01,1564.99 8624.95,1742.76 8624.95,1742.76 C 8624.95,1742.76 8622.18,1704.63 8606.27,1688.73 C 8590.37,1672.82 8552.24,1670.05 8552.24,1670.05 C 8552.24,1670.05 8730.01,1564.99 8730.01,1564.99 C 8730.01,1564.99 8730.01,1564.99 8730.01,1564.99 " />
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 8645.46,3384.46 L 7858,2597 L 7872,2583 L 8659.46,3370.46 Z " />
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 8775.49,3500.49 C 8775.49,3500.49 8597.72,3395.43 8597.72,3395.43 C 8597.72,3395.43 8635.85,3392.66 8651.75,3376.75 C 8667.66,3360.85 8670.43,3322.72 8670.43,3322.72 C 8670.43,3322.72 8775.49,3500.49 8775.49,3500.49 C 8775.49,3500.49 8775.49,3500.49 8775.49,3500.49 " />
+<path stroke="#000000" stroke-width="1" fill="transparent" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 8775.49,3500.49 C 8775.49,3500.49 8597.72,3395.43 8597.72,3395.43 C 8597.72,3395.43 8635.85,3392.66 8651.75,3376.75 C 8667.66,3360.85 8670.43,3322.72 8670.43,3322.72 C 8670.43,3322.72 8775.49,3500.49 8775.49,3500.49 C 8775.49,3500.49 8775.49,3500.49 8775.49,3500.49 " />
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 671.85 26)" style="font:normal normal normal 240px 'Times New Roman'" >
+H</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 689.182 31.4)" style="font:normal normal normal 180px 'Times New Roman'" >
+2</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 685.85 266)" style="font:normal normal normal 240px 'Times New Roman'" >
+XOH, </text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 749.846 266)" style="font:normal normal normal 240px 'Times New Roman'" >
+Y(OH)</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 817.842 271.4)" style="font:normal normal normal 180px 'Times New Roman'" >
+2</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 29.2 329)" style="font:normal normal normal 240px 'Times New Roman'" >
+Y(OH)</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 97.1961 334.4)" style="font:normal normal normal 180px 'Times New Roman'" >
+2</text>
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 5131.66,4330 L 3405,4330 L 3405,4310 L 5131.66,4310 Z " />
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 5305.66,4320 C 5305.66,4320 5105.66,4371 5105.66,4371 C 5105.66,4371 5130.66,4342.31 5130.66,4320 C 5130.66,4297.25 5105.66,4268 5105.66,4268 C 5105.66,4268 5305.66,4320 5305.66,4320 C 5305.66,4320 5305.66,4320 5305.66,4320 " />
+<path stroke="#000000" stroke-width="1" fill="transparent" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 5305.66,4320 C 5305.66,4320 5105.66,4371 5105.66,4371 C 5105.66,4371 5130.66,4342.31 5130.66,4320 C 5130.66,4297.25 5105.66,4268 5105.66,4268 C 5105.66,4268 5305.66,4320 5305.66,4320 C 5305.66,4320 5305.66,4320 5305.66,4320 " />
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 2835,5506 L 2835,4680 L 2855,4680 L 2855,5506 Z " />
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 2845,5680 C 2845,5680 2793,5480 2793,5480 C 2793,5480 2822.25,5505 2845,5505 C 2867.31,5505 2896,5480 2896,5480 C 2896,5480 2845,5680 2845,5680 C 2845,5680 2845,5680 2845,5680 " />
+<path stroke="#000000" stroke-width="1" fill="transparent" transform="matrix(0.1 0 0 0.1 -220.65 -109)" d="M 2845,5680 C 2845,5680 2793,5480 2793,5480 C 2793,5480 2822.25,5505 2845,5505 C 2867.31,5505 2896,5480 2896,5480 C 2896,5480 2845,5680 2845,5680 C 2845,5680 2845,5680 2845,5680 " />
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 147.85 308)" style="font:normal normal normal 240px 'Times New Roman'" >
+dehidration</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 76.85 399)" style="font:normal normal normal 240px 'Times New Roman'" >
+NH</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 111.514 404.4)" style="font:normal normal normal 180px 'Times New Roman'" >
+4</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 120.514 399)" style="font:normal normal normal 240px 'Times New Roman'" >
+(CO</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 161.854 404.4)" style="font:normal normal normal 180px 'Times New Roman'" >
+3</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 170.854 399)" style="font:normal normal normal 240px 'Times New Roman'" >
+)</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 178.854 404.4)" style="font:normal normal normal 180px 'Times New Roman'" >
+2</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 55.85 501)" style="font:normal normal normal 240px 'Times New Roman'" >
+precipitate</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 330.85 329)" style="font:normal normal normal 240px 'Times New Roman'" >
+lose </text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 375.59 329)" style="font:normal normal normal 240px 'Times New Roman'" >
+27 </text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 405.59 329)" style="font:normal normal normal 240px 'Times New Roman'" >
+mg </text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 442.258 329)" style="font:normal normal normal 240px 'Times New Roman'" >
+of </text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 468.258 329)" style="font:normal normal normal 240px 'Times New Roman'" >
+water</text>
+</svg>

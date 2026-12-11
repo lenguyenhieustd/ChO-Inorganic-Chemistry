@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620"><rect width="1000" height="620" fill="white"/><style>.t{font-family:"Times New Roman",Georgia,serif;font-size:32px;fill:#000}.b{font-weight:bold}.l{font-family:"Times New Roman",Georgia,serif;font-size:28px;font-style:italic;fill:#000}.sub{font-size:22px}.line{stroke:#000;stroke-width:1.8}.arr{fill:#000}</style>
+<line x1="395" y1="92" x2="252" y2="92" class="line"/><polygon points="235,92 252,84 252,100" class="arr"/>
+<line x1="540" y1="92" x2="758" y2="92" class="line"/><polygon points="775,92 758,84 758,100" class="arr"/>
+<line x1="480" y1="152" x2="480" y2="300" class="line"/><polygon points="480,135 472,152 488,152" class="arr"/>
+<line x1="395" y1="342" x2="152" y2="342" class="line"/><polygon points="135,342 152,334 152,350" class="arr"/>
+<line x1="565" y1="342" x2="828" y2="342" class="line"/><polygon points="845,342 828,334 828,350" class="arr"/>
+<line x1="430" y1="385" x2="322" y2="504" class="line"/><polygon points="310,515 316,497 328,507" class="arr"/>
+<line x1="530" y1="385" x2="738" y2="504" class="line"/><polygon points="750,515 732,507 744,497" class="arr"/>
+<text x="30" y="102" class="t">0.5 <tspan class="b">F + G</tspan></text>
+<text x="465" y="102" class="t b">E</text>
+<text x="835" y="102" class="t"><tspan class="b">F + H</tspan></text>
+<text x="440" y="352" class="t">Na metal</text>
+<text x="55" y="352" class="t b">D</text>
+<text x="910" y="352" class="t b">A</text>
+<text x="250" y="582" class="t b">C</text>
+<text x="785" y="582" class="t b">B</text>
+<text x="265" y="68" class="l">Fe(III) catalyst</text>
+<text x="625" y="68" class="l">C<tspan class="sub">2</tspan>H<tspan class="sub">2</tspan></text>
+<text x="505" y="235" class="l">liquid NH<tspan class="sub">3</tspan></text>
+<text x="250" y="322" class="l">naphthalene</text>
+<text x="270" y="382" class="l">THF</text>
+<text x="705" y="322" class="l">Excess O<tspan class="sub">2</tspan></text>
+<text x="195" y="470" class="l">0.5 L, EtNH<tspan class="sub">2</tspan></text>
+<text x="695" y="470" class="l">L, EtNH<tspan class="sub">2</tspan></text>
+</svg>
