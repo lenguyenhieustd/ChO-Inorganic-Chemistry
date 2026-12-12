@@ -80,19 +80,20 @@ h2 { max-width: 800px; margin: 30px auto 10px; padding: 0 20px; font-size: 22px;
 }
 .file:hover { background: #eef6ff; border-color: #000; }
 
-#reader { max-width: 900px; margin: 0 auto; padding: 0 20px 30px; }
+#reader { max-width: 1400px; margin: 0 auto; padding: 0 20px 30px; }
 #back { padding: 8px 12px; background: #fff; border: 1px solid #111; cursor: pointer; font-family: inherit; margin: 20px 0; }
-#content { line-height: 1.75; text-align: justify; text-justify: inter-word; }
+#content { line-height: 1.75; text-align: justify; text-justify: inter-word; max-width: 900px; margin-left: auto; margin-right: auto; }
 #content p { text-align: justify; text-justify: inter-word; }
 #content img { max-width: 100%; height: auto; }
 
-#content.two-col { column-count: 2; column-gap: 30px; max-width: 1100px; }
+#content.two-col { column-count: 2; column-gap: 40px; max-width: 1400px; margin-left: 0; margin-right: 0; }
+#content.two-col mjx-container { max-width: 100%; overflow-x: auto; }
 
 footer { text-align: right; font-size: 12px; padding: 15px 30px; border-top: 1px solid #eee; }
 
 @media (max-width: 768px) {
   .topbar { flex-direction: column; gap: 10px; }
-  #content.two-col { column-count: 2; }
+  #content.two-col { column-count: 1; max-width: 900px; margin-left: auto; margin-right: auto; }
 }
 .switch {
   position: relative;
