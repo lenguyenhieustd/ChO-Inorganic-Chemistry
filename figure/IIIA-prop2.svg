@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="630" viewBox="0 0 1060 630">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#000000" />
+    </marker>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#ffffff" />
+
+  
+  <text x="125" y="135" font-family="DejaVu Serif, Times New Roman, serif" font-size="20" font-weight="bold" fill="#000000" text-anchor="middle">A</text>
+  <text x="125" y="157" font-family="DejaVu Serif, Times New Roman, serif" font-size="14.5" fill="#000000" text-anchor="middle">(yellowish-white deliquescent solid,</text>
+  <text x="125" y="175" font-family="DejaVu Serif, Times New Roman, serif" font-size="14.5" fill="#000000" text-anchor="middle">sublimes on heating, M = 266)</text>
+
+  
+  <line x1="155" y1="129" x2="335" y2="129" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#arrow)" />
+  <text x="245" y="118" font-family="DejaVu Serif, Times New Roman, serif" font-size="16.5" fill="#000000" text-anchor="middle">H<tspan dy="4" font-size="12.5">2</tspan><tspan dy="-4">O (violently)</tspan></text>
+
+  
+  <text x="405" y="135" font-family="DejaVu Serif, Times New Roman, serif" font-size="19" fill="#000000" text-anchor="middle"><tspan font-weight="bold">B</tspan> (solution)</text>
+
+  
+  <line x1="472" y1="129" x2="495" y2="129" stroke="#000000" stroke-width="1.4" fill="none" />
+  <line x1="495" y1="58" x2="495" y2="330" stroke="#000000" stroke-width="1.4" fill="none" />
+
+  
+  <line x1="495" y1="58" x2="685" y2="58" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#arrow)" />
+  <text x="590" y="47" font-family="DejaVu Serif, Times New Roman, serif" font-size="16.5" fill="#000000" text-anchor="middle">NH<tspan dy="4" font-size="12.5">4</tspan><tspan dy="-4">Cl, NH</tspan><tspan dy="4" font-size="12.5">3</tspan></text>
+  <text x="700" y="63" font-family="DejaVu Serif, Times New Roman, serif" font-size="19" fill="#000000" text-anchor="start">white gelatinous precipitate</text>
+
+  
+  <line x1="495" y1="129" x2="685" y2="129" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#arrow)" />
+  <text x="590" y="118" font-family="DejaVu Serif, Times New Roman, serif" font-size="16.5" fill="#000000" text-anchor="middle">dil. HNO<tspan dy="4" font-size="12.5">3</tspan><tspan dy="-4">, AgNO</tspan><tspan dy="4" font-size="12.5">3</tspan></text>
+  <text x="700" y="135" font-family="DejaVu Serif, Times New Roman, serif" font-size="19" fill="#000000" text-anchor="start"><tspan font-weight="bold">C</tspan> (curdy white precipitate)</text>
+
+  
+  <line x1="710" y1="147" x2="710" y2="212" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#arrow)" />
+  <text x="722" y="185" font-family="DejaVu Serif, Times New Roman, serif" font-size="16.5" fill="#000000" text-anchor="start">dil. aqueous NH<tspan dy="4" font-size="12.5">3</tspan></text>
+  <text x="710" y="233" font-family="DejaVu Serif, Times New Roman, serif" font-size="19" fill="#000000" text-anchor="middle">dissolves</text>
+
+  
+  <line x1="495" y1="330" x2="685" y2="330" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#arrow)" />
+  <text x="590" y="319" font-family="DejaVu Serif, Times New Roman, serif" font-size="16.5" fill="#000000" text-anchor="middle">excess NH<tspan dy="4" font-size="12.5">3</tspan></text>
+  <text x="700" y="336" font-family="DejaVu Serif, Times New Roman, serif" font-size="19" fill="#000000" text-anchor="start"><tspan font-weight="bold">D</tspan> (gelatinous white precipitate)</text>
+
+  
+  <line x1="710" y1="348" x2="710" y2="413" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#arrow)" />
+  <text x="722" y="386" font-family="DejaVu Serif, Times New Roman, serif" font-size="16.5" fill="#000000" text-anchor="start">excess NaOH</text>
+  <text x="700" y="434" font-family="DejaVu Serif, Times New Roman, serif" font-size="19" fill="#000000" text-anchor="start"><tspan font-weight="bold">E</tspan> (clear solution)</text>
+
+  
+  <line x1="710" y1="446" x2="710" y2="511" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#arrow)" />
+  <text x="722" y="484" font-family="DejaVu Serif, Times New Roman, serif" font-size="16.5" fill="#000000" text-anchor="start">CO<tspan dy="4" font-size="12.5">2</tspan></text>
+  <text x="700" y="532" font-family="DejaVu Serif, Times New Roman, serif" font-size="19" fill="#000000" text-anchor="start"><tspan font-weight="bold">D</tspan> (reprecipitated)</text>
+
+  
+  <line x1="125" y1="188" x2="125" y2="262" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#arrow)" />
+  <text x="137" y="230" font-family="DejaVu Serif, Times New Roman, serif" font-size="16.5" fill="#000000" text-anchor="start">dry ether</text>
+
+  
+  <text x="125" y="285" font-family="DejaVu Serif, Times New Roman, serif" font-size="19" fill="#000000" text-anchor="middle"><tspan font-weight="bold">A</tspan> (unchanged in solution)</text>
+
+  
+  <line x1="125" y1="297" x2="125" y2="371" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#arrow)" />
+  <text x="137" y="339" font-family="DejaVu Serif, Times New Roman, serif" font-size="16.5" fill="#000000" text-anchor="start">LiH</text>
+  <text x="125" y="394" font-family="DejaVu Serif, Times New Roman, serif" font-size="19" font-weight="bold" fill="#000000" text-anchor="middle">F</text>
+
+  
+  <line x1="125" y1="406" x2="125" y2="480" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#arrow)" />
+  <text x="137" y="448" font-family="DejaVu Serif, Times New Roman, serif" font-size="16.5" fill="#000000" text-anchor="start">excess LiH</text>
+  <text x="125" y="503" font-family="DejaVu Serif, Times New Roman, serif" font-size="19" font-weight="bold" fill="#000000" text-anchor="middle">G</text>
+</svg>

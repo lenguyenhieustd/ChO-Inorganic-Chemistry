@@ -107,6 +107,10 @@ $$\ce{4B + C ->[> 2000\ ^\circ\text{C}] B_4C}$$
 <div style="text-align: justify;">
 
 **2.1.** **Strong reducing behavior, combustion, and hydrolysis:** Electron-deficient boranes featuring bridging three-center two-electron ($\ce{B-H-B}$) bonds—such as diborane ($\ce{B_2H_6}$)—act as potent reducing agents, igniting spontaneously in air and undergoing rapid hydrolysis with evolution of dihydrogen:
+ 
+<div style="display: flex; justify-content: center;">
+  <img src="figure/Diborane_02.svg" style="width: 40%; max-width: 90%;" alt="Diborane_02">
+</div>
 
 </div>
 
@@ -195,6 +199,10 @@ $$\ce{H_3BO_3 + 3C_2H_5OH <=> B(OC_2H_5)_3 + 3H_2O}$$
 $$\ce{Na_2B_4O_7\cdot 10H_2O ->[\Delta] Na_2B_4O_7 + 10H_2O}$$
 
 $$\ce{Na_2B_4O_7 + CuO ->[\text{melt}] 2NaBO_2 + Cu(BO_2)_2}$$
+
+<div style="display: flex; justify-content: center;">
+  <img src="figure/ion-tetraborate.svg" style="width: 70%; max-width: 90%;" alt="ion-tetraborate">
+</div>
 
 <div style="text-align: justify;">
 
