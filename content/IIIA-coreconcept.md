@@ -292,7 +292,7 @@ $$\ce{2Al + 6HCl -> 2AlCl_3 + 3H_2 ^}$$
 
 </div>
 
-2Al + 2NaOH + 6H_2O -> 2Na[Al(OH)_4] + 3H_2 ^
+$$\ce{2Al + 2NaOH + 6H_2O -> 2Na[Al(OH)_4] + 3H_2 ^}$$
 
 <div style="text-align: justify;">
 

@@ -60,3 +60,9 @@ Moving from $\ce{Ge}$ to $\ce{Sn}$ and $\ce{Pb}$ in Group 14, physical propertie
 </div>
 
 ## 2. Chemical properties
+
+### 2.1 Carbon and Silicon
+
+
+
+### 2.2 Ge, Sn and Pb
