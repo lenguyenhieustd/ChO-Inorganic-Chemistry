@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390">
+  <defs>
+    
+    <radialGradient id="atomLight" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#d8d8d8" />
+      <stop offset="100%" stop-color="#666666" />
+    </radialGradient>
+
+    <radialGradient id="atomMid" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#e5e5e5" />
+      <stop offset="55%" stop-color="#9a9a9a" />
+      <stop offset="100%" stop-color="#3a3a3a" />
+    </radialGradient>
+
+    <radialGradient id="atomDark" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#b8b8b8" />
+      <stop offset="60%" stop-color="#686868" />
+      <stop offset="100%" stop-color="#222222" />
+    </radialGradient>
+
+    
+    <radialGradient id="atomCap" cx="32%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="45%" stop-color="#bdbdbd" />
+      <stop offset="100%" stop-color="#303030" />
+    </radialGradient>
+  </defs>
+
+  
+  <polyline points="54,58 38,58 38,342 54,342" fill="none" stroke="#000000" stroke-width="2.4" stroke-linecap="square" />
+
+  
+  
+  <g stroke="#444444" stroke-width="1.6" stroke-dasharray="5,4">
+    <line x1="162.0" y1="128.0" x2="278.0" y2="128.0" />
+    <line x1="162.0" y1="268.0" x2="278.0" y2="268.0" />
+    <line x1="162.0" y1="128.0" x2="162.0" y2="268.0" />
+    <line x1="162.0" y1="128.0" x2="220.0" y2="190.0" />
+    <line x1="278.0" y1="128.0" x2="220.0" y2="190.0" />
+    <line x1="162.0" y1="268.0" x2="220.0" y2="190.0" />
+    <line x1="278.0" y1="268.0" x2="220.0" y2="190.0" />
+  </g>
+
+  
+  <g stroke="#111111" stroke-width="1.9" stroke-linecap="round">
+    <line x1="278.0" y1="128.0" x2="220.0" y2="162.0" />
+    <line x1="220.0" y1="162.0" x2="162.0" y2="128.0" />
+    <line x1="278.0" y1="268.0" x2="220.0" y2="302.0" />
+    <line x1="220.0" y1="302.0" x2="162.0" y2="268.0" />
+    <line x1="278.0" y1="128.0" x2="278.0" y2="268.0" />
+    <line x1="220.0" y1="162.0" x2="220.0" y2="302.0" />
+    <line x1="278.0" y1="128.0" x2="285.3" y2="215.0" />
+    <line x1="220.0" y1="162.0" x2="285.3" y2="215.0" />
+    <line x1="278.0" y1="268.0" x2="285.3" y2="215.0" />
+    <line x1="220.0" y1="302.0" x2="285.3" y2="215.0" />
+    <line x1="220.0" y1="162.0" x2="154.7" y2="215.0" />
+    <line x1="162.0" y1="128.0" x2="154.7" y2="215.0" />
+    <line x1="220.0" y1="302.0" x2="154.7" y2="215.0" />
+    <line x1="162.0" y1="268.0" x2="154.7" y2="215.0" />
+  </g>
+
+  
+  <g>
+    <circle cx="162.0" cy="128.0" r="9.5" fill="url(#atomDark)" stroke="#111111" stroke-width="1.6" />
+    <circle cx="162.0" cy="268.0" r="9.5" fill="url(#atomDark)" stroke="#111111" stroke-width="1.6" />
+    <circle cx="220.0" cy="190.0" r="10.5" fill="url(#atomCap)" stroke="#111111" stroke-width="1.6" />
+    <circle cx="278.0" cy="128.0" r="9.5" fill="url(#atomMid)" stroke="#111111" stroke-width="1.6" />
+    <circle cx="278.0" cy="268.0" r="9.5" fill="url(#atomMid)" stroke="#111111" stroke-width="1.6" />
+    <circle cx="220.0" cy="162.0" r="9.5" fill="url(#atomLight)" stroke="#111111" stroke-width="1.6" />
+    <circle cx="220.0" cy="302.0" r="9.5" fill="url(#atomLight)" stroke="#111111" stroke-width="1.6" />
+    <circle cx="285.3" cy="215.0" r="10.5" fill="url(#atomCap)" stroke="#111111" stroke-width="1.6" />
+    <circle cx="154.7" cy="215.0" r="10.5" fill="url(#atomCap)" stroke="#111111" stroke-width="1.6" />
+  </g>
+
+  
+  <polyline points="374,58 390,58 390,342 374,342" fill="none" stroke="#000000" stroke-width="2.4" stroke-linecap="square" />
+  <text x="414" y="64" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#000000" text-anchor="middle">4−</text>
+
+  
+  <g font-family="Arial, Helvetica, sans-serif" fill="#111111">
+    <text x="442" y="132" font-size="17" font-weight="bold">Zintl Polyatomic Clusters (D<tspan dy="5" font-size="12">3h</tspan><tspan dy="-5">)</tspan></text>
+    <line x1="442" y1="146" x2="725" y2="146" stroke="#cccccc" stroke-width="1.2" />
+
+    
+    <text x="448" y="182" font-size="21">
+      • [Ge<tspan dy="6" font-size="15">9</tspan><tspan dy="-12" font-size="15">4−</tspan><tspan dy="6">]</tspan>
+    </text>
+
+    
+    <text x="448" y="222" font-size="21">
+      • [Sn<tspan dy="6" font-size="15">9</tspan><tspan dy="-12" font-size="15">4−</tspan><tspan dy="6">]</tspan>
+    </text>
+
+    
+    <text x="448" y="262" font-size="21">
+      • [Pb<tspan dy="6" font-size="15">9</tspan><tspan dy="-12" font-size="15">4−</tspan><tspan dy="6">]</tspan>
+    </text>
+
+    <text x="448" y="304" font-size="14" fill="#444444">Tricapped trigonal prism</text>
+    <text x="448" y="324" font-size="14" fill="#444444">Group 14 Zintl anions</text>
+  </g>
+</svg>

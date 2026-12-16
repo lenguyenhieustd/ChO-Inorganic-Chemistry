@@ -1,0 +1,33 @@
+<?xml version="1.0" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="325px" height="183px" viewBox="0 0 325 183" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" >
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 270.083 81.9167)" style="font:normal normal normal 200px 'Arial'" >
+Na</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 295.65 74.1167)" style="font:normal normal normal 150px 'Arial'" >
++</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 10.2755 111.917)" style="font:normal normal normal 200px 'Arial'" >
+Na</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 35.8419 104.117)" style="font:normal normal normal 150px 'Arial'" >
++</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 165.56 21.9167)" style="font:normal normal normal 200px 'Arial'" >
+O</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 217.522 111.917)" style="font:normal normal normal 200px 'Arial'" >
+O</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 233.122 104.117)" style="font:normal normal normal 150px 'Arial'" >
+-</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 113.599 111.917)" style="font:normal normal normal 200px 'Arial'" >
+O</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 56.612 74.1167)" style="font:normal normal normal 150px 'Arial'" >
+-</text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 61.637 81.9167)" style="font:normal normal normal 200px 'Arial'" >
+O</text>
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -382.65 -383)" d="M 5514.1,4090.83 L 5534.1,4090.83 L 5534.1,4591.95 L 5514.1,4591.95 L 5514.1,4090.83 Z " />
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -382.65 -383)" d="M 5586.1,4090.83 L 5606.1,4090.83 L 5606.1,4591.95 L 5586.1,4591.95 L 5586.1,4090.83 Z " />
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -382.65 -383)" d="M 5992.14,4809.06 L 5982.14,4826.38 L 5560.1,4582.71 L 5560.1,4559.62 L 5992.14,4809.06 Z " />
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -382.65 -383)" d="M 4615.96,4637.62 L 4625.96,4620.3 L 4952.91,4809.06 L 4942.91,4826.38 L 4615.96,4637.62 Z " />
+<path stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 -382.65 -383)" d="M 5138.06,4826.38 L 5128.06,4809.06 L 5560.1,4559.62 L 5560.1,4582.71 L 5138.06,4826.38 Z " />
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 4.54219 170.317)" style="font:normal normal normal 320px 'Times New Roman'" >
+sodium </text>
+<text x="0" y="0" stroke="transparent" fill="#000000" transform="matrix(0.1 0 0 0.1 106.842 170.317)" style="font:normal normal normal 320px 'Times New Roman'" >
+peroxycarbonate</text>
+</svg>

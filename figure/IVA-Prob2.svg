@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 40 1260 380" width="1260" height="380">
+  <rect x="30" y="40" width="1260" height="380" fill="#ffffff"/>
+  <!-- A -->
+  <text x="125" y="105" text-anchor="middle" font-family="Times New Roman, serif" font-size="28" font-weight="bold" fill="#111">A</text>
+  <text x="125" y="135" text-anchor="middle" font-family="Times New Roman, serif" font-size="22" fill="#111">(yellow solid oxide)</text>
+  <!-- A -> B -->
+  <line x1="225" y1="100" x2="410" y2="100" stroke="#111" stroke-width="2.4"/>
+  <polygon points="422,100 408,93 408,107" fill="#111"/>
+  <text x="318" y="80" text-anchor="middle" font-family="Times New Roman, serif" font-size="24" fill="#111">warm dil. HNO<tspan dy="5" font-size="16">3</tspan></text>
+  <!-- B -->
+  <text x="445" y="105" text-anchor="start" font-family="Times New Roman, serif" font-size="28" font-weight="bold" fill="#111">B <tspan font-weight="normal" font-size="24">(clear, colorless soln.)</tspan></text>
+  <!-- B -> C -->
+  <line x1="740" y1="100" x2="925" y2="100" stroke="#111" stroke-width="2.4"/>
+  <polygon points="937,100 923,93 923,107" fill="#111"/>
+  <text x="832" y="80" text-anchor="middle" font-family="Times New Roman, serif" font-size="24" fill="#111">dil. H<tspan dy="5" font-size="16">2</tspan><tspan dy="-5">SO</tspan><tspan dy="5" font-size="16">4</tspan></text>
+  <!-- C -->
+  <text x="955" y="105" text-anchor="start" font-family="Times New Roman, serif" font-size="28" font-weight="bold" fill="#111">C <tspan font-weight="normal" font-size="24">(heavy white ppt.,</tspan></text>
+  <text x="978" y="135" text-anchor="start" font-family="Times New Roman, serif" font-size="22" fill="#111">insoluble in dil. acids)</text>
+  <!-- C -> D -->
+  <line x1="970" y1="155" x2="970" y2="230" stroke="#111" stroke-width="2.4"/>
+  <polygon points="970,242 963,230 977,230" fill="#111"/>
+  <text x="985" y="195" text-anchor="start" font-family="Times New Roman, serif" font-size="22" fill="#111">boil with conc. aq.</text>
+  <text x="985" y="220" text-anchor="start" font-family="Times New Roman, serif" font-size="22" fill="#111">CH<tspan dy="5" font-size="16">3</tspan><tspan dy="-5">COONH</tspan><tspan dy="5" font-size="16">4</tspan></text>
+  <!-- D -->
+  <text x="955" y="272" text-anchor="start" font-family="Times New Roman, serif" font-size="28" font-weight="bold" fill="#111">D <tspan font-weight="normal" font-size="24">(clear soln.,</tspan></text>
+  <text x="978" y="300" text-anchor="start" font-family="Times New Roman, serif" font-size="22" fill="#111">tetra-acetate complex)</text>
+  <!-- D -> E -->
+  <line x1="940" y1="285" x2="695" y2="285" stroke="#111" stroke-width="2.4"/>
+  <polygon points="683,285 697,278 697,292" fill="#111"/>
+  <text x="812" y="250" text-anchor="middle" font-family="Times New Roman, serif" font-size="21" fill="#111">K<tspan dy="5" font-size="15">2</tspan><tspan dy="-5">Cr</tspan><tspan dy="5" font-size="15">2</tspan><tspan dy="-5">O</tspan><tspan dy="5" font-size="15">7</tspan><tspan dy="-5"> in CH</tspan><tspan dy="5" font-size="15">3</tspan><tspan dy="-5">COOH /</tspan></text>
+  <text x="812" y="274" text-anchor="middle" font-family="Times New Roman, serif" font-size="21" fill="#111">acetate buffer</text>
+  <!-- E -->
+  <text x="670" y="290" text-anchor="end" font-family="Times New Roman, serif" font-size="28" font-weight="bold" fill="#111">E <tspan font-weight="normal" font-size="24">(bright yellow ppt.)</tspan></text>
+  <!-- E -> F -->
+  <line x1="560" y1="310" x2="560" y2="365" stroke="#111" stroke-width="2.4"/>
+  <polygon points="560,377 553,365 567,365" fill="#111"/>
+  <text x="575" y="350" text-anchor="start" font-family="Times New Roman, serif" font-size="22" fill="#111">excess conc. HCl</text>
+  <!-- F -->
+  <text x="430" y="405" text-anchor="start" font-family="Times New Roman, serif" font-size="28" font-weight="bold" fill="#111">F <tspan font-weight="normal" font-size="24">(pale yellow soln.: tetrachloroplumbate(II) &amp; dichromic acid)</tspan></text>
+</svg>

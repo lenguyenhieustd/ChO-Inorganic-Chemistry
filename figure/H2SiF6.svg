@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" width="380" height="280">
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#000000">
+    <text x="52" y="146" font-size="28" text-anchor="end">2</text>
+    <text x="66" y="146" font-size="28" text-anchor="middle">H</text>
+    <text x="82" y="133" font-size="20" text-anchor="middle">+</text>
+  </g>
+  <polyline points="118,42 104,42 104,238 118,238" fill="none" stroke="#000000" stroke-width="2.2" stroke-linecap="square" />
+  <g stroke="#000000" stroke-width="1.8" stroke-linecap="butt">
+    <line x1="201" y1="125" x2="198" y2="128" />
+    <line x1="194" y1="118" x2="190" y2="123" />
+    <line x1="187" y1="111" x2="182" y2="118" />
+    <line x1="180" y1="104" x2="174" y2="113" />
+    <line x1="173" y1="97"  x2="166" y2="108" />
+    <line x1="166" y1="90"  x2="158" y2="103" />
+  </g>
+  <g stroke="#000000" stroke-width="1.8" stroke-linecap="butt">
+    <line x1="201" y1="155" x2="198" y2="152" />
+    <line x1="194" y1="162" x2="190" y2="157" />
+    <line x1="187" y1="169" x2="182" y2="162" />
+    <line x1="180" y1="176" x2="174" y2="167" />
+    <line x1="173" y1="183" x2="166" y2="172" />
+    <line x1="166" y1="190" x2="158" y2="177" />
+  </g>
+  <line x1="215" y1="122" x2="215" y2="74" stroke="#000000" stroke-width="2.0" stroke-linecap="round" />
+  <line x1="215" y1="158" x2="215" y2="206" stroke="#000000" stroke-width="2.0" stroke-linecap="round" />
+  <polygon points="229,125 272,89 278,101" fill="#000000" />
+  <polygon points="229,155 278,179 272,191" fill="#000000" />
+  <g font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#000000" text-anchor="middle">
+    <text x="215" y="150">Si</text>
+    <text x="215" y="66">F</text>
+    <text x="215" y="232">F</text>
+    <text x="150" y="96">F</text>
+    <text x="150" y="204">F</text>
+    <text x="287" y="96">F</text>
+    <text x="287" y="204">F</text>
+  </g>
+  <polyline points="304,42 318,42 318,238 304,238" fill="none" stroke="#000000" stroke-width="2.2" stroke-linecap="square" />
+  <text x="336" y="48" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#000000" text-anchor="middle">2-</text>
+</svg>
