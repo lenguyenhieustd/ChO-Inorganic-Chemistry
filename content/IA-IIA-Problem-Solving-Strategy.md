@@ -1,8 +1,7 @@
-
 # Problem 1: Taken from THE 6TH IChO, Bucuresti, 1974 
-A mixture of two metals found in Mendeleejev's periodical table in different groups, reacted with $56\text{ cm}^3$ of hydrogen on heating (measured at STP conditions) to produce two ionic compounds. These compounds were allowed to react with $270\text{ mg}$ of water but only one third of water reacted. A basic solution was formed in which the content of hydroxides was $30\text{ \%}$ by mass and at the same time deposited a precipitate with a mass that represented $59.05\text{ \%}$ of a total mass of the products formed by the reaction. After filtration the precipitate was heated and its mass decreased by $27\text{ mg}$.
+A mixture of two metals found in Mendeleejev's periodical table in different groups, reacted with $56\text{ cm}^3$ of hydrogen on heating (measured at STP conditions) to produce two ionic compounds. These compounds were allowed to react with $270\text{ mg}$ of water but only one third of water reacted. A basic solution was formed in which the content of hydroxides was $30\text{ \%}$ by mass and at the same time deposited a precipitate with a mass that represented $59.05\text{ \%}$ of a total mass of the products formed by the reaction. After filtration the precipitate was heated and its mass decreased by $27\text{ mg}$ .
 
-When a stoichiometric amount of ammonium carbonate was added to the basic solution, a slightly soluble precipitate was obtained, at the same time ammonia was liberated and the content of hydroxides in the solution decreased to $16.81\text{ \%}$.
+When a stoichiometric amount of ammonium carbonate was added to the basic solution, a slightly soluble precipitate was obtained, at the same time ammonia was liberated and the content of hydroxides in the solution decreased to $16.81\text{ \%}$ .
 
  Determine the metals in the starting mixture and their masses.
  # Promblem 2: Taken from THE 40TH IChO, Budapest, Hungary, 2008: THE PREPARATORY PROBLEMS
@@ -13,9 +12,9 @@ When a stoichiometric amount of ammonium carbonate was added to the basic soluti
 
  Qualitative Observations: Thumb-sized pellets stored in mineral oil, less dense than water, reacting vigorously with $\ce{H_2O}$ or $\ce{HCl}$ to produce a basic solution (turning phenolphthalein pink), an acrid/malodorous product, and a flammable gas that burns with a **crimson flame**.
 
- Gas Volume Measurement: Reacting $1\text{ oz}$ ($28.350\text{ g}$) of the pellets with $\ce{H_2O}$ or $\ce{HCl}$ evolves $3.068\text{ ft}^3$ of gas at $80.0\ ^\circ\text{F}$ ($26.67\ ^\circ\text{C}$) and $101325\text{ Pa}$ ($1\text{ ft} = 30.48\text{ cm}$).
+ Gas Volume Measurement: Reacting $1\text{ oz}$ ( $28.350\text{ g}$ ) of the pellets with $\ce{H_2O}$ or $\ce{HCl}$ evolves $3.068\text{ ft}^3$ of gas at $80.0\ ^\circ\text{F}$ ( $26.67\ ^\circ\text{C}$ ) and $101325\text{ Pa}$ ( $1\text{ ft} = 30.48\text{ cm}$ ).
 
- Gravimetric Measurement: Dissolving $1\text{ oz}$ of the substance in $\ce{H_2O}$, neutralizing with $\ce{HF}$ until phenolphthalein decolorizes, and evaporating to dryness yields $3\frac{1}{8}\text{ oz}$ ($3.125\text{ oz}$) of an anhydrous white fluoride residue.
+ Gravimetric Measurement: Dissolving $1\text{ oz}$ of the substance in $\ce{H_2O}$ , neutralizing with $\ce{HF}$ until phenolphthalein decolorizes, and evaporating to dryness yields $3\frac{1}{8}\text{ oz}$ ( $3.125\text{ oz}$ ) of an anhydrous white fluoride residue.
 
  **Clue & Task:** Holmes connects the substance to their past adventure with "Professor Urey" (Harold Urey, discoverer of deuterium). Identify the substance in the box and deduce its possible intended purpose?
 
@@ -38,12 +37,12 @@ The scheme below summarises some reactions of sodium metal. Where L is Cryptan 2
 
 </div>
  
- **1.** Compound $\ce{A}$ is white, crystalline solids. Identify it and discuss the bonding in the anion. How do the metals $\ce{Li}$ and $\ce{K}$ react with excess $\ce{O2}$?
+ **1.** Compound $\ce{A}$ is white, crystalline solids. Identify it and discuss the bonding in the anion. How do the metals $\ce{Li}$ and $\ce{K}$ react with excess $\ce{O_2}$ ?
 
-**2.** Compounds $\ce{B}$ and $\ce{C}$ are both deeply coloured solids. Identify each of them and briefly discuss the driving force for their formation. Note that the $\ce{EtNH2}$ acts only as a solvent for these reactions.
+**2.** Compounds $\ce{B}$ and $\ce{C}$ are both deeply coloured solids. Identify each of them and briefly discuss the driving force for their formation. Note that the $\ce{EtNH_2}$ acts only as a solvent for these reactions.
 
 **3.** Solutions of $\ce{D}$ and $\ce{E}$ are deep green and blue, respectively. What are the species present in these solutions?
 
-**4.** Compound $\ce{G}$ is a white crystalline ionic solid, while $\ce{F}$ is a colourless, highly flammable gas that does not condense in liquid $\ce{NH3}$. Identify $\ce{F}$ and $\ce{G}$.
+**4.** Compound $\ce{G}$ is a white crystalline ionic solid, while $\ce{F}$ is a colourless, highly flammable gas that does not condense in liquid $\ce{NH_3}$ . Identify $\ce{F}$ and $\ce{G}$ .
 
-**5.** Compound $\ce{H}$ is a white, ionic solid. One mole of the gas $\ce{F}$ is formed for each mole of $\ce{H}$ that is formed. Identify compound $\ce{H}$.
+**5.** Compound $\ce{H}$ is a white, ionic solid. One mole of the gas $\ce{F}$ is formed for each mole of $\ce{H}$ that is formed. Identify compound $\ce{H}$ .
