@@ -25,7 +25,7 @@
 We will draw a mind map for this problem and add annotations/captions to make it easy to visualize:
 
 <div style="display: flex; justify-content: center;">
-  <img src="figure/IVA-prob2.svg" style="width: 90%; max-width: 100%;" alt="IVA-prob2">
+  <img src="figure/IVA-Prob2.svg" style="width: 90%; max-width: 100%;" alt="IVA-Prob2">
 </div>
 
 <div style="text-align: justify;">
@@ -63,7 +63,7 @@ We will draw a mind map for this problem and add annotations/captions to make it
 Mind map for the Problem:
 
 <div style="display: flex; justify-content: center;">
-  <img src="figure/IVA-prob3.svg" style="width: 90%; max-width: 100%;" alt="IVA-prob3">
+  <img src="figure/IVA-Prob3.svg" style="width: 90%; max-width: 100%;" alt="IVA-Prob3">
 </div>
 
 <div style="text-align: justify;">
