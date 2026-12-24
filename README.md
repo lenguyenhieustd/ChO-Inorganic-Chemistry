@@ -1,11 +1,13 @@
 # Inorganic Chemistry
 
-### Descriptive Chemistry
-### Bibliography for Olympiad students
+## Descriptive Chemistry
+## Bibliography for Olympiad students
 
-**Hieu N Le**
+**Hieu N. Le**
 
-> © 2026 Kaiser - Hieu N Le. Summaries and solutions by the author.
+*Ongoing Inorganic Chemistry compilation with 3 of 14 chapters drafted and standardized to date. Subsequent chapters — including their schematics and content — are scheduled for incremental release.*
+
+> © 2026 Hieu N. Le. Summaries and solutions by the author.
 
 ---
 
@@ -20,19 +22,20 @@ This document presents the theory of several elements in the periodic table, alo
 
 ---
 
-## 🌐 Read Online
+## Read Online
 
 **Website:** https://lenguyenhieustd.github.io/ChO-Inorganic-Chemistry/
 
 Read directly on web — no download needed.
-Use **Article View** to switch to 2-column mode like the original LaTeX article.
-
-**Full PDF (LaTeX):** [inorganicchem.pdf](./inorganicchem.pdf)
-**LaTeX Source:** [inorganicchem.tex](./inorganicchem.tex)
+Use the **2 columns** toggle to switch to 2-column mode like the original LaTeX article.
 
 ---
 
 ## Contents
+
+Chapters:
+- Main-group: IA-IIA, IIIA, IVA, VA, VIA, VIIA, VIIIA
+- Transition: IIIB, IVB, VB, VIB, VIIB, VIIIB, IB-IIB
 
 This document covers:
 
@@ -44,7 +47,7 @@ Source: `maingroup/main-group elements`
 
 ### 2. Transition elements
 
-**Chemistry of the transition elements:** all transition elements in periods 4 and 5 (except **Cd**), as well as ***Pt, Au*** and ***Hg***
+**Chemistry of the transition elements:** all transition elements in periods 4 and 5 (except *Cd*), as well as *Pt, Au* and *Hg*
 
 Source: `transitiongroup/transition elements`
 
@@ -66,10 +69,10 @@ Follow the recommended study approach: read the summary, try the problem yoursel
 
 Original document is typeset in LaTeX:
 
-- `documentclass[11pt, letterpaper, twocolumn]{article}`
+- `\documentclass[11pt, letterpaper, twocolumn]{article}`
 - Font: Charter, two-column layout
 - Header: Black box `Inorganic Chemistry` + `Bibliography for Olympiad students`
-- Footer: `© 2026 Kaiser - Hieu N Le`
+- Footer: `© 2026 Hieu N. Le`
 - Chemistry typesetting: `mhchem`, `siunitx`
 
 The website version keeps the same 2-column article look via CSS.
@@ -78,14 +81,15 @@ The website version keeps the same 2-column article look via CSS.
 
 ## Sources & Originality
 
-- **Summaries and solutions:** by the author, Hieu N Le
+- **Summaries and solutions:** by the author, Hieu N. Le
 - **Problems:** taken from the collection of olympiad problems at the IIS / IChO
 
 ---
 
 ## Author
 
-**Hieu N Le**
+**Hieu N. Le**
 Descriptive Chemistry — Inorganic Chemistry for Olympiad students
 
-This project is still in progress. New elements and thinking frameworks will be added.
+Comments and suggestions are welcome and may be sent to
+lenguyenhieustd@gmail.com or lenguyenhieu@thptchuyenhatinh.edu.vn
