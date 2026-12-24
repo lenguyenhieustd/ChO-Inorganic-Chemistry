@@ -38,8 +38,8 @@ Use the **2 columns** toggle to switch to 2-column mode like the original LaTeX 
 | Group | Chapters | Status | Source |
 | :--- | :--- | :--- | :--- |
 | Main-group | IA-IIA, IIIA, IVA | Drafted & standardized (3/14) | `maingroup/` |
-| Main-group | VA, VIA, VIIA, VIIIA | Pending update | `maingroup/` |
-| Transition | IIIB, IVB, VB, VIB, VIIB, VIIIB, IB-IIB | Pending update | `transitiongroup/` |
+| Main-group | VA, VIA, VIIA, VIIIA | Comming soon | `maingroup/` |
+| Transition | IIIB, IVB, VB, VIB, VIIB, VIIIB, IB-IIB | Comming soon | `transitiongroup/` |
 
 This document covers:
 
