@@ -43,13 +43,13 @@ This document covers:
 
 **Chemistry of the main-group elements:** all main-group elements except for the radioactive ones
 
-Source: `maingroup/main-group elements`
+Source: `maingroup/`
 
 ### 2. Transition elements
 
 **Chemistry of the transition elements:** all transition elements in periods 4 and 5 (except *Cd*), as well as *Pt, Au* and *Hg*
 
-Source: `transitiongroup/transition elements`
+Source: `transitiongroup/`
 
 ---
 
