@@ -5,7 +5,7 @@
 
 **Hieu N. Le**
 
-*Ongoing Inorganic Chemistry compilation with 3 of 14 chapters drafted and standardized to date. Subsequent chapters — including their schematics and content — are scheduled for incremental release.*
+*Ongoing Inorganic Chemistry compilation with 3 of 14 chapters drafted and standardized to date. Future chapters — including their schematics and content — will be added over time without a fixed schedule.*
 
 > © 2026 Hieu N. Le. Summaries and solutions by the author.
 
@@ -29,13 +29,17 @@ This document presents the theory of several elements in the periodic table, alo
 Read directly on web — no download needed.
 Use the **2 columns** toggle to switch to 2-column mode like the original LaTeX article.
 
+*Note: If you browse raw `.md` or `.tex` files directly in `maingroup/` or `transitiongroup/` on GitHub, `mhchem` / `siunitx` formulas may not render properly — please use the website above for the best reading experience.*
+
 ---
 
 ## Contents
 
-Chapters:
-- Main-group: IA-IIA, IIIA, IVA, VA, VIA, VIIA, VIIIA
-- Transition: IIIB, IVB, VB, VIB, VIIB, VIIIB, IB-IIB
+| Group | Chapters | Status | Source |
+| :--- | :--- | :--- | :--- |
+| Main-group | IA-IIA, IIIA, IVA | Drafted & standardized (3/14) | `maingroup/` |
+| Main-group | VA, VIA, VIIA, VIIIA | Pending update | `maingroup/` |
+| Transition | IIIB, IVB, VB, VIB, VIIB, VIIIB, IB-IIB | Pending update | `transitiongroup/` |
 
 This document covers:
 
