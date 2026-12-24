@@ -43,7 +43,7 @@ This document covers:
 
 **Chemistry of the main-group elements:** all main-group elements except for the radioactive ones
 
-Source: `maingroup/`
+Source: `maingroup/` 
 
 ### 2. Transition elements
 
